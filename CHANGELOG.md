@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/rsscloud/socketsub/compare/socketsub-v0.2.0...socketsub-v0.2.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies with security advisories ([f583720](https://github.com/rsscloud/socketsub/commit/f5837203cbdd3d383f799f9d660bb4dbf12c804c))
+* **deps:** update dependencies with security advisories ([bf67060](https://github.com/rsscloud/socketsub/commit/bf67060dbaf1034db7a2b05ce8b06faefab7be2a))
+
 ## [0.2.0](https://github.com/rsscloud/socketsub/compare/socketsub-v0.1.0...socketsub-v0.2.0) (2026-10-24)
 
 
